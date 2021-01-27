@@ -50,6 +50,7 @@ Appending the shakespeare.txt file to the existing word_list.txt which is presen
 [cloudera@quickstart ~]$ hadoop fs -appendToFile shakespear.txt word_list.txt /user/cloudera/bdp/icp1/new_text.txt
 Appending the file new_text.txt to the existing word_list.txt and shakespeare.txt which is present in the Hadoop.
 
+
 ![](https://github.com/aaackc/Big-data-programing/blob/main/BDP_ICP1/Documentation/terminal%20commands.PNG)
 
 
@@ -76,3 +77,9 @@ There were no such limitations in this ICP as the instructions were easy to foll
 
 https://hadoop.apache.org/docs/r2.4.1/hadoop-project-dist/hadoop-common/FileSystemShell.html
 http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/CommandsManual.html
+
+
+## Demo Video:
+
+[BDP _ ICP1](https://www.youtube.com/watch?v=7TJO8nyrkRM)
+
