@@ -1,6 +1,6 @@
 # Title
 
-Installation/ Cloudera/ HUE
+## Installation/ Cloudera/ HUE
 
 
 # Description
