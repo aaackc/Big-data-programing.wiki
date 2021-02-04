@@ -8,7 +8,7 @@
 ## Objectives:
 1. Counting the frequency of words in the given input with MapReduce algorithm
 2. Counting the frequency of words in given text file that starts with letter ‘a’
-3. Determine the prime number in input and print number only once (Bonus)
+3. Determinning the prime number in input and print number only once (Bonus)
 
 
  ## How map reduce works?
@@ -179,7 +179,7 @@ View the wordcount output.
 
 ## Learnings from the Lesson:
 
-We have learnt how to how to create java projects to run Mapreduce using Hadoop libraries. We then tested our algrithms on some of the test data and find out different results as mentioned above.
+We have learned how to create java projects to run Mapreduce using Hadoop libraries, then we tested our algrithms on some of the test data and find out different results as mentioned above.
 
 
 ## Limitations:
@@ -193,4 +193,6 @@ https://data-flair.training/blogs/hadoop-mapreduce-flow/
 https://hadoop.apache.org/docs/r1.2.1/mapred_tutorial.html
 
 
+## Demo Video:
 
+[BDP_ ICP2](https://www.youtube.com/watch?v=uTcHEjRu2ZM)
