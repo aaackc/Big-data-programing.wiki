@@ -1,6 +1,6 @@
 # Title
 
-## Hadoop Mapreduce and Hadoop Distriputed File System (HDFS)
+## Hadoop Mapreduce and Hadoop Distributed File System (HDFS)
 
 
 # Description
