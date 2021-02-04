@@ -116,7 +116,7 @@ View the wordcount of word starting with letter a.
 ### Output
 
 
-![](https://github.com/aaackc/Big-data-programing/blob/main/BDP_ICP2/Documentation/Words%20starting%20with%20letter%20a%20Freuqency%20Count%20Output.PNG
+![](https://github.com/aaackc/Big-data-programing/blob/main/BDP_ICP2/Documentation/Words%20starting%20with%20letter%20a%20Freuqency%20Count%20Output.PNG)
 
 
 ## Viewing output file HUE
